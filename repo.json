@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mysekai-sound-se",
+  "kind": "mysekai_sound_se",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-mysekai-sound-se/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-mysekai-sound-se/",
+  "status": "ready"
+}
